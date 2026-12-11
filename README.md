@@ -91,10 +91,10 @@ Gosto de aprender na prática, desenvolver projetos pessoais e acadêmicos e tra
       alt="Projeto Sistema RH"
     />
   </a>
-  <a href="https://github.com/VictorHp21/Meu-portfolio">
+  <a href="[https://github.com/VictorHp21/Meu-portfolio](https://github.com/VictorHp21/Projetos_Java/tree/master/Projeto%20Tron)">
     <img
       src="https://github-readme-stats.vercel.app/api/pin/?username=VictorHp21&repo=Meu-portfolio&theme=midnight-purple&hide_border=true"
-      alt="Projeto Meu Portfólio"
+      alt="Projeto Jogo Tron"
     />
   </a>
 </p>
